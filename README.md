@@ -1,25 +1,81 @@
-# Hi, I'm Abdul Ahad
 
-Founder of **Parallax** and **Cy71 Terminal** — building AI-powered digital solutions for clients worldwide, from Abu Dhabi, UAE.
+<div align="center">
 
-## What I do
+# 👋 Hey, I'm Abdul Ahad
 
-- **AI & Automation** — AI content creation and practical AI tools for business
-- **Web Development** — fast, modern websites and web apps
-- **Digital Marketing** — SEO/AEO, Google Ads and Meta Ads
-- **Graphic Design** — brand identity and social media design
-- **Cyber Security** — account security, recovery and protection
+### Founder • AI Developer • Web Developer • Digital Creator
 
-## Tech I work with
+Building digital experiences with AI, code & creativity.
 
-HTML5 · CSS3 · JavaScript · PHP · WordPress · GSAP · Three.js · C# (Unity)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=AI+%26+Automation;Web+Development;Digital+Marketing;Cyber+Security;Building+Parallax+%26+Cy71+Terminal" />
 
-## Currently
+📍 Abu Dhabi, UAE | 🇧🇩 Originally from Feni, Bangladesh
 
-- Growing Parallax IT's AI and web services
-- Building web projects for Bangladeshi users
-- Open to freelance projects and collaborations
+</div>
 
 ---
 
-*Abdul Ahad — Abu Dhabi, UAE · Originally from Feni, Bangladesh*
+## 🚀 About Me
+
+- Founder of **Parallax & Cy71 Terminal**
+- Building AI-powered digital solutions.
+- Interested in modern web technologies and automation.
+- Open to freelance projects and collaborations.
+
+## 💻 What I Do
+
+| Service | Focus |
+|---|---|
+| 🤖 AI & Automation | AI tools and smart solutions |
+| 🌐 Web Development | Modern websites and web apps |
+| 📈 Digital Marketing | SEO, Google Ads, Meta Ads |
+| 🎨 Graphic Design | Branding and social media |
+| 🔐 Cyber Security | Account security and protection |
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,git,github,vscode,cs,unity&perline=5" />
+
+</div>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdulahad-studio&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulahad-studio&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdulahad-studio&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+## 🐍 Contribution Animation
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/abdulahad-studio/abdulahad-studio/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+## 🌆 3D Contribution City
+
+<div align="center">
+
+![3D Contribution](./profile-3d-contrib/profile-night-rainbow.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Let's Build Something Amazing!
+
+**Abdul Ahad** • Founder of Parallax & Cy71 Terminal
+
+*Turning ideas into digital reality.*
+
+</div>

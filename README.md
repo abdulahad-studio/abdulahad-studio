@@ -56,7 +56,7 @@ Building digital experiences with AI, code & creativity.
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/abdulahad-studio/abdulahad-studio/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/abdulahad-studio/abdulahad-studio/output/github-contribution-grid-snake.svg)
 
 </div>
 

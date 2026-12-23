@@ -48,8 +48,6 @@ Building digital experiences with AI, code & creativity.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulahad-studio&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdulahad-studio&theme=tokyo-night&hide_border=true" />
-
 </div>
 
 ## 🐍 Contribution Animation

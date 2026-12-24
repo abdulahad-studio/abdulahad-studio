@@ -1,4 +1,4 @@
-name: GitHub Profile Animations
+name: Update profile dimensions
 
 on:
   schedule:
@@ -9,39 +9,21 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Check out profile repository
         uses: actions/checkout@v6
-
-      - name: Generate 3D Contribution
-        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: abdulahad-studio
-
-      - name: Save 3D Contribution
+      - name: Regenerate living profile assets
+        run: python3 scripts/update_profile.py
+      - name: Commit refreshed assets
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
-          git add profile-3d-contrib/
-          if ! git diff --cached --quiet; then
-            git commit -m "Update 3D contribution"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/d2-contributions.svg assets/d4-branch-time.svg assets/status.svg
+          if git diff --cached --quiet; then
+            echo "No changes tonight."
+          else
+            git commit -m "Profile dimensions: nightly refresh"
             git push
           fi
-
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: abdulahad-studio
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg
-
-      - name: Publish Snake
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_branch: output
-          publish_dir: ./dist

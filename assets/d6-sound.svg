@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="6D — Abdul Ahad sound universe">
+<title>6D — Abdul Ahad sound universe</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#101736"/><stop offset="1" stop-color="#071a12"/></linearGradient>
+<radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#388bfd" stop-opacity=".55"/><stop offset="1" stop-color="#388bfd" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fb950" stop-opacity=".5"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+<radialGradient id="globe" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".38" stop-color="#388bfd"/><stop offset=".72" stop-color="#1f6feb"/><stop offset="1" stop-color="#0a1a33"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#238636"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bc8cff"/><stop offset="1" stop-color="#8957e5"/></linearGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{opacity:1}50%{opacity:.35}100%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes sweep{0%{transform:translateX(-500px) skewX(-18deg)}55%,100%{transform:translateX(1500px) skewX(-18deg)}}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+.bob{animation:bob 3.8s ease-in-out infinite}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+.blink{animation:blink .9s steps(1) infinite}
+</style>
+</defs>
+<rect width="1200" height="540" rx="28" fill="url(#bg)"/>
+<circle cx="600" cy="230" r="360" fill="url(#glowG)"/>
+<text x="600" y="74" text-anchor="middle" font-size="21" letter-spacing="5" font-weight="800" fill="#3fb950">6D · SOUND OF GITHUB</text>
+<text x="600" y="140" text-anchor="middle" font-size="64" font-weight="800" fill="#f0f6fc">Abdul Ahad</text>
+<g transform="translate(600,268) scale(1.28)">
+    <ellipse cx="0" cy="112" rx="92" ry="17" fill="#000" opacity=".42"/>
+    <rect x="-52" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.0s infinite"/><rect x="-28" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.18s infinite"/><rect x="-4" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.36s infinite"/><rect x="20" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.54s infinite"/><rect x="44" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.72s infinite"/>
+    <path d="M-62 -28 L-38 -78 L-8 -42 Z" fill="#f0f6fc"/><path d="M62 -28 L38 -78 L8 -42 Z" fill="#f0f6fc"/>
+    <ellipse cx="0" cy="8" rx="76" ry="68" fill="#f0f6fc"/>
+    <ellipse cx="24" cy="26" rx="52" ry="44" fill="#c9d1d9" opacity=".55"/>
+    <ellipse cx="-27" cy="2" rx="9" ry="14" fill="#0d1117"/><ellipse cx="27" cy="2" rx="9" ry="14" fill="#0d1117"/>
+    <path d="M-14 34 Q0 44 14 34" fill="none" stroke="#57606a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-78 18 A82 82 0 0 1 78 18" fill="none" stroke="#238636" stroke-width="17" stroke-linecap="round"/>
+        <rect x="-98" y="8" width="38" height="68" rx="16" fill="url(#green)"/><rect x="60" y="8" width="38" height="68" rx="16" fill="url(#green)"/></g>
+<rect x="64" y="454" width="24" height="46" rx="7" fill="url(#green)" style="transform-origin:76px 500px;animation:eq 0.85s ease-in-out -0.0s infinite"/><rect x="103" y="417" width="24" height="83" rx="7" fill="url(#green)" style="transform-origin:115px 500px;animation:eq 0.96s ease-in-out -0.07s infinite"/><rect x="142" y="380" width="24" height="120" rx="7" fill="url(#green)" style="transform-origin:154px 500px;animation:eq 1.07s ease-in-out -0.14s infinite"/><rect x="181" y="343" width="24" height="157" rx="7" fill="url(#green)" style="transform-origin:193px 500px;animation:eq 1.18s ease-in-out -0.21000000000000002s infinite"/><rect x="220" y="426" width="24" height="74" rx="7" fill="url(#green)" style="transform-origin:232px 500px;animation:eq 1.29s ease-in-out -0.28s infinite"/><rect x="259" y="389" width="24" height="111" rx="7" fill="url(#green)" style="transform-origin:271px 500px;animation:eq 0.85s ease-in-out -0.35000000000000003s infinite"/><rect x="298" y="352" width="24" height="148" rx="7" fill="url(#green)" style="transform-origin:310px 500px;animation:eq 0.96s ease-in-out -0.42000000000000004s infinite"/><rect x="337" y="435" width="24" height="65" rx="7" fill="url(#green)" style="transform-origin:349px 500px;animation:eq 1.07s ease-in-out -0.49000000000000005s infinite"/><rect x="376" y="398" width="24" height="102" rx="7" fill="url(#green)" style="transform-origin:388px 500px;animation:eq 1.18s ease-in-out -0.56s infinite"/><rect x="415" y="361" width="24" height="139" rx="7" fill="url(#green)" style="transform-origin:427px 500px;animation:eq 1.29s ease-in-out -0.6300000000000001s infinite"/><rect x="454" y="444" width="24" height="56" rx="7" fill="url(#green)" style="transform-origin:466px 500px;animation:eq 0.85s ease-in-out -0.7000000000000001s infinite"/><rect x="493" y="407" width="24" height="93" rx="7" fill="url(#green)" style="transform-origin:505px 500px;animation:eq 0.96s ease-in-out -0.77s infinite"/><rect x="532" y="370" width="24" height="130" rx="7" fill="url(#green)" style="transform-origin:544px 500px;animation:eq 1.07s ease-in-out -0.8400000000000001s infinite"/><rect x="571" y="453" width="24" height="47" rx="7" fill="url(#green)" style="transform-origin:583px 500px;animation:eq 1.18s ease-in-out -0.9100000000000001s infinite"/><rect x="610" y="416" width="24" height="84" rx="7" fill="url(#green)" style="transform-origin:622px 500px;animation:eq 1.29s ease-in-out -0.9800000000000001s infinite"/><rect x="649" y="379" width="24" height="121" rx="7" fill="url(#green)" style="transform-origin:661px 500px;animation:eq 0.85s ease-in-out -1.05s infinite"/><rect x="688" y="342" width="24" height="158" rx="7" fill="url(#green)" style="transform-origin:700px 500px;animation:eq 0.96s ease-in-out -1.12s infinite"/><rect x="727" y="425" width="24" height="75" rx="7" fill="url(#green)" style="transform-origin:739px 500px;animation:eq 1.07s ease-in-out -1.1900000000000002s infinite"/><rect x="766" y="388" width="24" height="112" rx="7" fill="url(#green)" style="transform-origin:778px 500px;animation:eq 1.18s ease-in-out -1.2600000000000002s infinite"/><rect x="805" y="351" width="24" height="149" rx="7" fill="url(#green)" style="transform-origin:817px 500px;animation:eq 1.29s ease-in-out -1.33s infinite"/><rect x="844" y="434" width="24" height="66" rx="7" fill="url(#green)" style="transform-origin:856px 500px;animation:eq 0.85s ease-in-out -1.4000000000000001s infinite"/><rect x="883" y="397" width="24" height="103" rx="7" fill="url(#green)" style="transform-origin:895px 500px;animation:eq 0.96s ease-in-out -1.4700000000000002s infinite"/><rect x="922" y="360" width="24" height="140" rx="7" fill="url(#green)" style="transform-origin:934px 500px;animation:eq 1.07s ease-in-out -1.54s infinite"/><rect x="961" y="443" width="24" height="57" rx="7" fill="url(#green)" style="transform-origin:973px 500px;animation:eq 1.18s ease-in-out -1.61s infinite"/><rect x="1000" y="406" width="24" height="94" rx="7" fill="url(#green)" style="transform-origin:1012px 500px;animation:eq 1.29s ease-in-out -1.6800000000000002s infinite"/><rect x="1039" y="369" width="24" height="131" rx="7" fill="url(#green)" style="transform-origin:1051px 500px;animation:eq 0.85s ease-in-out -1.7500000000000002s infinite"/><rect x="1078" y="452" width="24" height="48" rx="7" fill="url(#green)" style="transform-origin:1090px 500px;animation:eq 0.96s ease-in-out -1.8200000000000003s infinite"/><rect x="1117" y="415" width="24" height="85" rx="7" fill="url(#green)" style="transform-origin:1129px 500px;animation:eq 1.07s ease-in-out -1.8900000000000001s infinite"/>
+<text x="600" y="532" text-anchor="middle" font-size="21" fill="#9fb0c3">Code and music, in one rhythm · Indie Pop since 2021</text>
+</svg>

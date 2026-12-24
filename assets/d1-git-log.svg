@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="1D — Abdul Ahad git log">
+<title>1D — Abdul Ahad git log</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#101736"/><stop offset="1" stop-color="#071a12"/></linearGradient>
+<radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#388bfd" stop-opacity=".55"/><stop offset="1" stop-color="#388bfd" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fb950" stop-opacity=".5"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+<radialGradient id="globe" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".38" stop-color="#388bfd"/><stop offset=".72" stop-color="#1f6feb"/><stop offset="1" stop-color="#0a1a33"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#238636"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bc8cff"/><stop offset="1" stop-color="#8957e5"/></linearGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{opacity:1}50%{opacity:.35}100%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes sweep{0%{transform:translateX(-500px) skewX(-18deg)}55%,100%{transform:translateX(1500px) skewX(-18deg)}}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+.bob{animation:bob 3.8s ease-in-out infinite}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+.blink{animation:blink .9s steps(1) infinite}
+</style>
+</defs>
+<rect width="1200" height="540" rx="28" fill="url(#bg)"/>
+<rect x="34" y="34" width="1132" height="472" rx="22" fill="#010409" stroke="#30363d"/>
+<circle cx="76" cy="76" r="11" fill="#f85149"/><circle cx="112" cy="76" r="11" fill="#d29922"/><circle cx="148" cy="76" r="11" fill="#3fb950"/>
+<text x="188" y="86" font-size="24" fill="#7d8590" class="mono">abdulahad-studio — 1D · one line of history</text>
+<text x="58" y="150" font-size="34" font-weight="700" fill="#f0f6fc" class="mono">$ git log --oneline</text><text x="84" y="205" font-size="27" class="mono"><tspan fill="#f78166">a1b2c3d</tspan> <tspan fill="#3fb950">(HEAD → main)</tspan> <tspan fill="#79c0ff">Entrepreneur · Web Developer</tspan></text><circle cx="58" cy="196" r="7" fill="#3fb950" class="pulse" style="animation-delay:-0.0s"/><line x1="58" y1="203" x2="58" y2="244" stroke="#30363d" stroke-width="3"/><text x="84" y="253" font-size="27" class="mono"><tspan fill="#f78166">e4f5a6b</tspan> <tspan fill="#3fb950"></tspan> <tspan fill="#c9d1d9">Ship Strangerly BD — live</tspan></text><circle cx="58" cy="244" r="7" fill="#3fb950" class="pulse" style="animation-delay:-0.25s"/><line x1="58" y1="251" x2="58" y2="292" stroke="#30363d" stroke-width="3"/><text x="84" y="301" font-size="27" class="mono"><tspan fill="#f78166">c7d8e9f</tspan> <tspan fill="#3fb950"></tspan> <tspan fill="#c9d1d9">Ship Sob Seba — 2,351 websites</tspan></text><circle cx="58" cy="292" r="7" fill="#3fb950" class="pulse" style="animation-delay:-0.5s"/><line x1="58" y1="299" x2="58" y2="340" stroke="#30363d" stroke-width="3"/><text x="84" y="349" font-size="27" class="mono"><tspan fill="#f78166">1a2b3c4</tspan> <tspan fill="#3fb950"></tspan> <tspan fill="#c9d1d9">Cyber Security · Ethical Hacking</tspan></text><circle cx="58" cy="340" r="7" fill="#3fb950" class="pulse" style="animation-delay:-0.75s"/><line x1="58" y1="347" x2="58" y2="388" stroke="#30363d" stroke-width="3"/><text x="84" y="397" font-size="27" class="mono"><tspan fill="#f78166">5d6e7f8</tspan> <tspan fill="#3fb950"></tspan> <tspan fill="#c9d1d9">Indie Pop artist since 2021</tspan></text><circle cx="58" cy="388" r="7" fill="#3fb950" class="pulse" style="animation-delay:-1.0s"/><line x1="58" y1="395" x2="58" y2="436" stroke="#30363d" stroke-width="3"/><text x="84" y="445" font-size="27" class="mono"><tspan fill="#f78166">9a0b1c2</tspan> <tspan fill="#3fb950"></tspan> <tspan fill="#c9d1d9">Abu Dhabi ↔ Feni</tspan></text><circle cx="58" cy="436" r="7" fill="#3fb950" class="pulse" style="animation-delay:-1.25s"/>
+<rect x="760" y="448" width="15" height="30" fill="#3fb950" class="blink"/>
+</svg>

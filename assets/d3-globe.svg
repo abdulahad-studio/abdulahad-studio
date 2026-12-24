@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="3D — Abdul Ahad GitHub globe">
+<title>3D — Abdul Ahad GitHub globe</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#101736"/><stop offset="1" stop-color="#071a12"/></linearGradient>
+<radialGradient id="glowB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#388bfd" stop-opacity=".55"/><stop offset="1" stop-color="#388bfd" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3fb950" stop-opacity=".5"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+<radialGradient id="globe" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".38" stop-color="#388bfd"/><stop offset=".72" stop-color="#1f6feb"/><stop offset="1" stop-color="#0a1a33"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".05"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39d353"/><stop offset="1" stop-color="#238636"/></linearGradient>
+<linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bc8cff"/><stop offset="1" stop-color="#8957e5"/></linearGradient>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{opacity:1}50%{opacity:.35}100%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes sweep{0%{transform:translateX(-500px) skewX(-18deg)}55%,100%{transform:translateX(1500px) skewX(-18deg)}}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(9px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+.bob{animation:bob 3.8s ease-in-out infinite}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+.blink{animation:blink .9s steps(1) infinite}
+</style>
+</defs>
+<rect width="1200" height="540" rx="28" fill="url(#bg)"/>
+<circle cx="900" cy="120" r="360" fill="url(#glowB)"/><circle cx="180" cy="520" r="300" fill="url(#glowG)"/>
+<text x="64" y="78" font-size="21" letter-spacing="5" font-weight="800" fill="#3fb950">3D · GITHUB GLOBE</text>
+    <text x="62" y="148" font-size="68" font-weight="800" fill="#f0f6fc">Abdul Ahad</text>
+    <text x="64" y="192" font-size="26" fill="#9fb0c3">Entrepreneur · Web &amp; PHP · Cyber · Ethical</text>
+<g class="floaty"><circle cx="900" cy="275" r="216" fill="url(#glowB)"/>
+    <circle cx="900" cy="275" r="158" fill="url(#globe)"/>
+    <ellipse cx="900" cy="275" rx="66.36" ry="158" fill="none" stroke="#bfe3ff" stroke-opacity=".65" stroke-width="2.5">
+      <animate attributeName="rx" values="22.12;145.36;22.12" dur="7s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="900" cy="275" rx="158" ry="66.36" fill="none" stroke="#bfe3ff" stroke-opacity=".55" stroke-width="2.5"/>
+    <ellipse cx="843.12" cy="208.64" rx="47.4" ry="25.28" fill="#fff" opacity=".5" transform="rotate(-24 843.12 208.64)"/>
+    <circle cx="813.1" cy="251.3" r="7" fill="#39d353" class="pulse"/><circle cx="955.3" cy="341.36" r="6" fill="#f78166" class="pulse"/>
+    </g><g transform="translate(565,365) scale(1.18)">
+    <ellipse cx="0" cy="112" rx="92" ry="17" fill="#000" opacity=".42"/>
+    <rect x="-52" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.0s infinite"/><rect x="-28" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.18s infinite"/><rect x="-4" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.36s infinite"/><rect x="20" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.54s infinite"/><rect x="44" y="58" width="17" height="42" rx="8" fill="#c9d1d9" style="animation:wave 1.7s ease-in-out -0.72s infinite"/>
+    <path d="M-62 -28 L-38 -78 L-8 -42 Z" fill="#f0f6fc"/><path d="M62 -28 L38 -78 L8 -42 Z" fill="#f0f6fc"/>
+    <ellipse cx="0" cy="8" rx="76" ry="68" fill="#f0f6fc"/>
+    <ellipse cx="24" cy="26" rx="52" ry="44" fill="#c9d1d9" opacity=".55"/>
+    <ellipse cx="-27" cy="2" rx="9" ry="14" fill="#0d1117"/><ellipse cx="27" cy="2" rx="9" ry="14" fill="#0d1117"/>
+    <path d="M-14 34 Q0 44 14 34" fill="none" stroke="#57606a" stroke-width="5" stroke-linecap="round"/>
+    </g>
+<g class="bob" style="animation-delay:0s"><rect x="88" y="268" width="202" height="46" rx="23" fill="#161b22" fill-opacity=".95" stroke="#30363d"/>
+    <text x="189.0" y="298" text-anchor="middle" font-size="21" font-weight="700" fill="#ff7b72" class="mono">&lt;?php ?&gt;</text></g><g class="bob" style="animation-delay:-1.2s"><rect x="300" y="330" width="94" height="46" rx="23" fill="#161b22" fill-opacity=".95" stroke="#30363d"/>
+    <text x="347.0" y="360" text-anchor="middle" font-size="21" font-weight="700" fill="#79c0ff" class="mono">CYBER</text></g><g class="bob" style="animation-delay:-2.3s"><rect x="120" y="452" width="118" height="46" rx="23" fill="#161b22" fill-opacity=".95" stroke="#30363d"/>
+    <text x="179.0" y="482" text-anchor="middle" font-size="21" font-weight="700" fill="#bc8cff" class="mono">ETHICAL</text></g>
+<g class="bob" style="animation-delay:-0.0s"><rect x="120" y="392" width="64" height="64" rx="10" fill="#238636"/><path d="M120 392 L136 376 L200 376 L184 392 Z" fill="#39d353"/><path d="M184 392 L200 376 L200 440 L184 456 Z" fill="#0e4429"/></g><g class="bob" style="animation-delay:-0.7s"><rect x="215" y="420" width="48" height="48" rx="10" fill="#26a641"/><path d="M215 420 L231 404 L279 404 L263 420 Z" fill="#39d353"/><path d="M263 420 L279 404 L279 452 L263 468 Z" fill="#0e4429"/></g><g class="bob" style="animation-delay:-1.4s"><rect x="980" y="400" width="58" height="58" rx="10" fill="#238636"/><path d="M980 400 L996 384 L1054 384 L1038 400 Z" fill="#39d353"/><path d="M1038 400 L1054 384 L1054 442 L1038 458 Z" fill="#0e4429"/></g><g class="bob" style="animation-delay:-2.0999999999999996s"><rect x="1075" y="428" width="42" height="42" rx="10" fill="#39d353"/><path d="M1075 428 L1091 412 L1133 412 L1117 428 Z" fill="#39d353"/><path d="M1117 428 L1133 412 L1133 454 L1117 470 Z" fill="#0e4429"/></g><g class="bob" style="animation-delay:-2.8s"><rect x="880" y="438" width="36" height="36" rx="10" fill="#006d32"/><path d="M880 438 L896 422 L932 422 L916 438 Z" fill="#39d353"/><path d="M916 438 L932 422 L932 458 L916 474 Z" fill="#0e4429"/></g>
+</svg>
